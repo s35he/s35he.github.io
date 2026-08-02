@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Shiyu He"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
+  bio              : ""
   location         : "Canada"
   employer         : "McGill University"
   uri              : # URL
@@ -225,10 +225,10 @@ collections:
     output: true
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
     output: true
