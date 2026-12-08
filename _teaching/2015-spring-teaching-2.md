@@ -1,11 +1,11 @@
 ---
 title: "Teaching experience 2"
 collection: teaching
-type: "Workshop"
+type: "Guest Lecturer"
 permalink: /teaching/2015-spring-teaching-1
-venue: "University 1, Department"
-date: 2015-01-01
-location: "City, Country"
+venue: "McGill University, Department of Epidemiology, Biostatistics and Occupational Health"
+date: Fall 2026
+location: "Montreal, Canada"
 ---
 
 This is a description of a teaching experience. You can use markdown like any other post.
