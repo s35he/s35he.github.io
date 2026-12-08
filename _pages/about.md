@@ -2,6 +2,9 @@
 permalink: /
 title: "About Me"
 author_profile: true
+header:
+  overlay_image: /images/background1.jpg
+  overlay_filter: 0.35 # Darkens the image slightly (0 to 1) so white title text stays readable
 redirect_from: 
   - /about/
   - /about.html
