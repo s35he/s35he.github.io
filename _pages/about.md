@@ -14,3 +14,27 @@ I am a postdoctoral researcher in the Department of Epidemiology, Biostatistics 
 
 My research interest lies at the intersection of Bayesian methodology, spatio-temporal statistics, and data-driven applications in environmental and public health.
 
+
+<div id="research-skills" style="font-size: 0.9em; line-height: 1.6; display: flex; flex-wrap: wrap; gap: 2em; margin-top: 1.2em; margin-bottom: 1.5em;">
+  <div style="flex: 1; min-width: 240px;">
+    <h3 style="margin-top: 0; margin-bottom: 0.5em;">Research Interests</h3>
+    <ul style="margin: 0; padding-left: 1.2em;">
+      <li>Bayesian Inference &amp</li>
+      <li>Partial Identification</li>
+      <li>Spatio-temporal Statistics</li>
+      <li>Misclassification &amp; Measurement Error</li>
+      <li>Causal Inference &amp; Epidemiologic Methods</li>
+    </ul>
+  </div>
+
+  <div style="flex: 1; min-width: 240px;">
+    <h3 style="margin-top: 0; margin-bottom: 0.5em;">Skills</h3>
+    <ul style="margin: 0; padding-left: 1.2em;">
+      <li><strong>Programming:</strong> R, Python, Java, Excel VBA</li>
+      <li><strong>Statistical Modeling:</strong> Bayesian Inference, MCMC, Approximate Bayesian Inference</li>
+      <li><strong>Tools &amp; Reproducibility:</strong> Git/GitHub, LaTeX, Quarto / R Markdown, Linux / HPC</li>
+    </ul>
+  </div>
+</div>
+
+
