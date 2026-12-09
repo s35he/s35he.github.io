@@ -252,6 +252,9 @@ defaults:
     values:
       layout: single
       author_profile: true
+      header:
+        overlay_image: "background1.jpg"
+        overlay_filter: 0.25
   # _teaching
   - scope:
       path: ""
