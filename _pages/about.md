@@ -19,8 +19,7 @@ My research interest lies at the intersection of Bayesian methodology, spatio-te
   <div style="flex: 1; min-width: 240px;">
     <h3 style="margin-top: 0; margin-bottom: 0.5em;">Research Interests</h3>
     <ul style="margin: 0; padding-left: 1.2em;">
-      <li>Bayesian Inference &amp</li>
-      <li>Partial Identification</li>
+      <li>Bayesian Methods &amp; Partial Identification</li>
       <li>Spatio-temporal Statistics</li>
       <li>Misclassification &amp; Measurement Error</li>
       <li>Causal Inference &amp; Epidemiologic Methods</li>
