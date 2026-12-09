@@ -10,8 +10,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a postdoctoral researcher in the Department of Epidemiology, Biostatistics and Occupational Health at McGill University, working under Dr. Mabel Carabali at McGill and Dr. Paul Gustafson at UBC. I hold a PhD in Statistics from the University of Waterloo, supervised by <a href="https://swong.ca" target="_blank" style="color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor;">Dr. Samuel W.K. Wong</a>
-{:target="_blank"}. 
+I am a postdoctoral researcher in the Department of Epidemiology, Biostatistics and Occupational Health at McGill University, working under Dr. Mabel Carabali at McGill and Dr. Paul Gustafson at UBC. I hold a PhD in Statistics from the University of Waterloo, supervised by <a href="https://swong.ca" target="_blank" style="color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor;">Dr. Samuel W.K. Wong</a>. 
 
 My research interest lies at the intersection of Bayesian methodology, spatio-temporal statistics, and data-driven applications in environmental and public health.
 
