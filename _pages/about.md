@@ -10,7 +10,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a postdoctoral researcher in the Department of Epidemiology, Biostatistics and Occupational Health at McGill University, working under <a href="https://www.mcgill.ca/epi-biostat-occh/mabel-carabali" target="_blank" style="color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor;">Dr. Mabel Carabali</a> at McGill and Dr. Paul Gustafson at UBC. I graduated from the University of Waterloo with a PhD in Statistics, supervised by <a href="https://swong.ca" target="_blank" style="color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor;">Dr. Samuel W.K. Wong</a>. 
+I am a postdoctoral researcher in the Department of Epidemiology, Biostatistics and Occupational Health at McGill University, working under <a href="https://www.mcgill.ca/epi-biostat-occh/mabel-carabali" target="_blank" style="color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor;">Dr. Mabel Carabali</a> at McGill and <a href="https://www.paulgstf.com/" target="_blank" style="color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor;">Dr. Paul Gustafson</a> at UBC. I completed my PhD in Statistics at the University of Waterloo under the supervision of <a href="https://swong.ca" target="_blank" style="color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor;">Dr. Samuel W.K. Wong</a>. 
 
 My research interest lies at the intersection of Bayesian methodology, spatio-temporal statistics, and data-driven applications in environmental and public health.
 
