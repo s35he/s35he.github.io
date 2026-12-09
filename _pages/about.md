@@ -29,7 +29,7 @@ My research interest lies at the intersection of Bayesian methodology, spatio-te
   <div style="flex: 1; min-width: 240px;">
     <h3 style="margin-top: 0; margin-bottom: 0.5em;">Skills</h3>
     <ul style="margin: 0; padding-left: 1.2em;">
-      <li><strong>Programming:</strong> R, Python, Java, Excel VBA</li>
+      <li><strong>Programming:</strong> R, Python, C++, Java</li>
       <li><strong>Statistical Modeling:</strong> Bayesian Inference, MCMC, Approximate Bayesian Inference</li>
       <li><strong>Tools &amp; Reproducibility:</strong> Git/GitHub, LaTeX, Quarto / R Markdown, Linux / HPC</li>
     </ul>
