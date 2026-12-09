@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: ""
+title: "About Me"
 author_profile: true
 header:
   overlay_image: "https://s35he.github.io/images/background1.jpg"
