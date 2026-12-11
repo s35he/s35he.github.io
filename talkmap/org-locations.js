@@ -1,8 +1,8 @@
 var addressPoints = [
   [
-    "Talk 2 on Relevant Topic in Your Field<br />London School of Testing; London, UK",
-    51.5074456,
-    -0.1277653
+    "Integrating satellite images and in situ samples for the inference and prediction of harmful algae blooms in Western Lake Erie.<br />Spatial Statistics Conference; Boulder, USA",
+    40.0149856,
+    -105.270545
   ],
   [
     "Statistical Challenges in the Analysis of Sequence and Structure Data for the COVID- 19 Spike Protein.<br />University of Waterloo, Department of Statistics and Actuarial Science; Waterloo, CA",
@@ -10,13 +10,13 @@ var addressPoints = [
     -80.5222961
   ],
   [
-    "Tutorial 1 on Relevant Topic in Your Field<br />UC-Berkeley Institute for Testing Science; Berkeley, CA, USA",
-    37.8708393,
-    -122.272863
+    "Understanding the Impact of Climate Change on Canadian Economics: Historical and Future Perspectives.<br />SSC Annual Meeting; Ottawa, Canada",
+    45.4208777,
+    -75.6901106
   ],
   [
-    "Conference Proceeding talk 3 on Relevant Topic in Your Field<br />Testing Institute of America 2014 Annual Conference; Los Angeles, CA, USA",
-    34.0536909,
-    -118.242766
+    "Spatio-temporal data fusion for the analysis of in situ and remote sensing data using the INLA-SPDE approach.<br />Ecohydrology Research Group; Waterloo, CA",
+    43.4652699,
+    -80.5222961
   ]
 ];
